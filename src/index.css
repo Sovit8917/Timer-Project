@@ -1,0 +1,30 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+html,body {
+height: 100%;
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+background: #222;
+color: white;
+}
+
+button{
+  padding: 10px 25px;
+  border: none;
+  outline: none;
+  box-shadow: 2px 3px 4px #ec71ea99;
+  border-radius: 5px;
+  margin: 10px;
+  color: #555;
+
+}
+
+button:active{
+  background: #56f;
+}
